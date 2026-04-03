@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Logs
+*.log
+signals.log
+
+# SSL temp files
+trading_ssl_*.pem
+
+# OS
+.DS_Store
+Thumbs.db

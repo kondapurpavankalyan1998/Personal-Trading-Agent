@@ -1,0 +1,31 @@
+# Ignore virtual environments
+.venv/
+venv/
+env/
+
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Signal / log history (runtime files)
+signals.log
+*.log
+
+# Git metadata
+.git/
+.gitignore
+
+# VS Code settings
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Test artefacts
+.pytest_cache/
+*.egg-info/
+dist/
+build/
